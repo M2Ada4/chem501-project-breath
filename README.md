@@ -14,3 +14,6 @@ git add File name -> git commit -m  -> git push
     1) IAQ (Indoor Air Quality) gives a measurement of the relative change in amibent TVOC (Total Volatile Organic Compounds) scaling from 0-500 (Clean-heavily polluted).
         1.5) TVOCs don't show what VOCs are present but gives an overview of pollution
     2) IAQ Accuracy ranges from 0-3 and it reflects the current state of background calibration
+    3) Equivalent CO₂ (eCO₂): An estimated CO₂ concentration in ppm.
+    4) Breath-VOC Equivalent (bVOC): An estimate of VOCs typically caused by human presence.
+    5) Compensated Temperature & Humidity: More accurate ambient readings.
