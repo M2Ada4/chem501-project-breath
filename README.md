@@ -8,5 +8,9 @@ Working code to convert an Arduino into a breathalyzer
     #define SECRET_SERVER "xxxxxxxxxxx.cedalo.cloud"
 
 # To Upload
-
 git add [File name] -> git commit -m  -> git push
+
+# BSEC Reading meanings
+    1) IAQ (Indoor Air Quality) gives a measurement of the relative change in amibent TVOC (Total Volatile Organic Compounds) scaling from 0-500 (Clean-heavily polluted).
+        1.5) TVOCs don't show what VOCs are present but gives an overview of pollution
+    2) IAQ Accuracy ranges from 0-3 and it reflects the current state of background calibration
