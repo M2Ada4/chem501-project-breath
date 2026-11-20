@@ -14,7 +14,7 @@ float pressureValue = 0;
 float gasValue = 0;
 
 // Read the current time
-unsigned long startTime = millis() / 1000 ;
+unsigned long startTime = millis() / 1000;
 
 void setup(){
   // Read from serial port, turn on the sensors
@@ -28,7 +28,7 @@ void setup(){
   pressure.begin();
   gas.begin();
   bsec.begin();
-}
+} 
 
 void loop(){
   static auto lastCheck= millis();

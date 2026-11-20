@@ -1,5 +1,5 @@
 # chem501-project-breath
-Working code to convert an Arduino into a breathalyzer
+Working code to convert an Arduino into a dectector for TVOCs
 
 # To run this code
  You'll need your own arduino_secrets.h file it should look like this:
