@@ -38,8 +38,15 @@ void loop(){
   if (millis() - lastCheck >= 1000) {
     lastCheck = millis();
     Serial.println(String("temperature: ") + String(int(temperature.value())));
-    Serial.println(String("pressure: ") + pressure.toString());
+    Serial.println(String("pressure: ") + String(pressure.value()));
     Serial.println(String("gas: ") + String(gas.value()));
-    Serial.println(String("BSEC info: ") + bsec.toString());
+    Serial.println(String("iaq: ") + String(bsec.iaq()));
+    Serial.println(String("iaq_s: ") + String(bsec.iaq_s()));
+    Serial.println(String("b_voc_eq: ") + String(bsec.b_voc_eq()));
+    Serial.println(String("carbondioxide_eq: ") + String(bsec.co2_eq()));
+    Serial.println(String("accuracy: ") + String(bsec.accuracy()));
+    Serial.println(String("comp_t: ") + String(bsec.comp_t()));
+    Serial.println(String("comp_h: ") + String(bsec.comp_h()));
+    Serial.println(String("comp_g: ") + String(bsec.comp_g()));
   }
 }
