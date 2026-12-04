@@ -6,9 +6,8 @@ Working code to convert an Arduino into a dectector for TVOCs
     #define SECRET_SSID "[]"        // your network SSID (name)
     #define SECRET_PASS "[]"     // your network password (use for WPA, or use as key for WEP)
     #define SECRET_SERVER "xxxxxxxxxxx.cedalo.cloud"
+Additionally, to allow for specific identification of TVOCs you'll need to calibrate your Nicla device using the BME AI Studio (Bosch Sensortec). You will also need to allow the device to reach an accuracy value of 3.0 before taking results
 
-# To Upload
-git add File name -> git commit -m  -> git push
 
 # BSEC Reading meanings
     1) IAQ (Indoor Air Quality) gives a measurement of the relative change in amibent TVOC (Total Volatile Organic Compounds) scaling from 0-500 (Clean-heavily polluted).
