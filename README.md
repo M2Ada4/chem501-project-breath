@@ -1,5 +1,5 @@
-# chem501-project-breath
-Working code to convert an Arduino into a dectector for TVOCs
+# chem501-project-drinks
+Working code to convert an Arduino into a dectector to guess drinks
 
 # To run this code
  You'll need your own arduino_secrets.h file it should look like this:
@@ -7,7 +7,6 @@ Working code to convert an Arduino into a dectector for TVOCs
     #define SECRET_PASS "[]"     // your network password (use for WPA, or use as key for WEP)
     #define SECRET_SERVER "xxxxxxxxxxx.cedalo.cloud"
 
-Additionally, to allow for specific identification of TVOCs you'll need to calibrate your Nicla device using the BME AI Studio (Bosch Sensortec). You will also need to allow the device to reach an accuracy value of 3.0 before taking results
 
 # BSEC Reading meanings
     1) IAQ (Indoor Air Quality) gives a measurement of the relative change in amibent TVOC (Total Volatile Organic Compounds) scaling from 0-500 (Clean-heavily polluted).
