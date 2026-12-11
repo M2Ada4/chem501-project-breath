@@ -1,16 +1,16 @@
 //Included libaries
 #include "Arduino_BHY2Host.h"
 
-// Define sensor names
+// Define sensors used
 Sensor temperature(SENSOR_ID_TEMP);
 SensorBSEC bsec (SENSOR_ID_BSEC);
 
-// Tell the Arduino what numbers are going exist
+// Tells the Arduino what numbers are going exist
 unsigned long timeValue = 0;
 float temperatureValue = 0;
 
 void setup(){
-  // Read from serial port, turn on the sensors
+  // Reads from the serial port and turns on the sensors
   Serial.begin(115200);
 
   unsigned long startWait = millis();
@@ -26,7 +26,7 @@ void loop(){
   static auto lastCheck= millis();
   BHY2Host.update();
 
-  // Check sensor values every second  
+  // Checks sensors values every second and prints results in rows in a 'name': format 
   if (millis() - lastCheck >= 1000) {
     lastCheck = millis();
     Serial.println(String("temperature: ") + String(int(temperature.value())));
