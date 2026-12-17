@@ -1,0 +1,20 @@
+Conversions for air readings
+py .\BSEC2DataLogConverter.py .\kitchin_air 0 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\lab_air 0 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\lab_air_2 0 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\wolfson_suite_2 0 .\NiclaSenseME_BoardConfiguration.bmeconfig
+
+Conversions for ethanol readings
+py .\BSEC2DataLogConverter.py .\ethanol5percent 1 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\ethanol_15_percent 1 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\ethanol_in_lab 1 .\NiclaSenseME_BoardConfiguration.bmeconfig
+
+Conversions for coffee readings
+py .\BSEC2DataLogConverter.py .\coffee_grounds 2 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\instant_coffee_grounds 2 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\coffee_hot_grounds 2 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\coffee_hot_instant 2 .\NiclaSenseME_BoardConfiguration.bmeconfig
+
+Conversions for hot chocolate readings
+py .\BSEC2DataLogConverter.py .\hot_chocolate 3 .\NiclaSenseME_BoardConfiguration.bmeconfig
+py .\BSEC2DataLogConverter.py .\hot_chocolate_powder 3 .\NiclaSenseME_BoardConfiguration.bmeconfig
