@@ -4,7 +4,7 @@ Working code to convert an Arduino into a dectector to guess drinks. Run Data re
 # Authors
 Morgan Adams - Plotting, Graphing, and Guessing Code and Database Acquisition
 Thomas Martyn Stephens - Using the BME 4-1 AI Gas Sensor
-Oliver Dunlop - Website Code and Whiskey Dataset
+Oliver Dunlop - Code for Future Website Application
 
 # If you wish to modify this code to run remotely
  You'll need your own arduino_secrets.h file it should look like this:
